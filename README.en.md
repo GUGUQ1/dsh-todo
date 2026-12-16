@@ -1,5 +1,13 @@
 # dsh-todo
 
+> **Notice: once the official DSH Timeline plugin is available, this plugin is no longer recommended**
+>
+> If your DeepSeek Harness ships with or offers an official "Timeline" plugin through the official plugin catalog, please prefer the official plugin and stop using this community plugin (`dsh-todo`).
+>
+> The official timeline is maintained together with DSH itself, so it stays aligned with the app's client and data model. This plugin is a community project, and there is no guarantee it will keep up with every future DSH release.
+>
+> Until that plugin is available, this plugin keeps working as before, and existing workspace boards and per-conversation boards stay where they are: the workspace board in `todolist.json`, the private board under `$DSH_HOME/dsh-todo/<session-id>/private.json`.
+
 A project plan panel for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH): a right-sidebar tab that tracks cross-session work by stage, with dependencies and due dates.
 
 **It is closer to a whiteboard you share with the agent than to a task manager.** The panel schedules nothing, nags nobody and never starts work on its own — it is a note board in the right sidebar: you write down where things stand, the agent writes down where it stands, and both of you read the same board.
